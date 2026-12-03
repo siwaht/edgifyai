@@ -40,10 +40,10 @@ const AgentWorkflow = () => {
             className="font-display"
             style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)', fontWeight: 800, color: colors.text, letterSpacing: '-0.03em', lineHeight: 1.15, marginBottom: '16px' }}
           >
-            From First Call to Live Agent
+            From First Call to Autonomous Agent
           </h2>
           <p style={{ color: colors.textSecondary, fontSize: '1rem', maxWidth: '54ch', margin: '0 auto', lineHeight: 1.7 }}>
-            A four-stage engagement that gets you to a working agent quickly, then keeps improving it on real conversation data.
+            A four-stage engagement that gets a narrow, valuable agent live quickly — then expands its autonomy on real conversation data, never on hope.
           </p>
         </motion.div>
 

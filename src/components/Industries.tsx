@@ -83,7 +83,7 @@ const Industries = () => {
             Built for Your Industry
           </h2>
           <p style={{ color: colors.textSecondary, fontSize: '1rem', maxWidth: '54ch', margin: '0 auto', lineHeight: 1.7 }}>
-            The same platform, tuned to the conversations and paperwork your teams actually deal with every day.
+            The same platform, tuned to the conversations, documents and transactions your teams actually handle every day.
           </p>
         </motion.div>
 

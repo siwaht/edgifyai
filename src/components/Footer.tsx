@@ -30,7 +30,7 @@ const Footer = () => {
             <div style={{ maxWidth: 320 }}>
               <Logo size={36} showText={true} />
               <p style={{ color: colors.textSecondary, fontSize: '0.875rem', lineHeight: 1.7, marginTop: '14px' }}>
-                We build and run production AI agents — voice, vision and chat — that talk to your customers and take action in the systems your team already uses.
+                We design, build and run production AI agents — voice, chat, vision and agentic commerce — that talk to your customers and take action in the systems your team already uses.
               </p>
               {/* LinkedIn */}
               <a

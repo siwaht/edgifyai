@@ -54,7 +54,7 @@ const CTA = () => {
               color: colors.accent,
               marginBottom: '24px',
             }}>
-              <Sparkles size={12} /> Free agent audit
+              <Sparkles size={12} /> Free agent opportunity audit
             </div>
 
             <h2
@@ -64,7 +64,7 @@ const CTA = () => {
               Find Out What an Agent Could Take Off Your Plate
             </h2>
             <p style={{ color: colors.textSecondary, fontSize: '1rem', lineHeight: 1.7, maxWidth: '50ch', margin: '0 auto 36px' }}>
-              Send us one workflow — the call queue, the inbox, the paperwork — and we will come back with an agent design, a realistic rollout plan and the numbers behind it.
+              Send us one workflow — the call queue, the inbox, the paperwork, the checkout. We will come back with an agent design, a realistic rollout plan and the numbers behind it.
             </p>
 
             <div className="flex flex-wrap gap-4 justify-center">

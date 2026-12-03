@@ -104,7 +104,7 @@ const Contact = () => {
             </span>
           </h2>
           <p style={{ color: colors.textSecondary, fontSize: '1rem', maxWidth: '50ch', margin: '0 auto', lineHeight: 1.7 }}>
-            Share the workflow that costs you the most time. We will map it, show you where an agent fits, and give you an honest view of what it takes.
+            Share the workflow that costs you the most time. We will map it, show you where an agent fits, and give you an honest view of cost, timeline and payback.
           </p>
         </motion.div>
 

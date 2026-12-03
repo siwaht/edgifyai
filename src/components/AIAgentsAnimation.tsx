@@ -13,7 +13,7 @@ const AGENTS = [
   { id: 'vision', label: 'Vision', x: 520, y: 260, size: 34 },
   { id: 'browser', label: 'Browser', x: 80, y: 260, size: 34 },
   { id: 'memory', label: 'Memory', x: 180, y: 370, size: 30 },
-  { id: 'evals', label: 'Evals', x: 420, y: 370, size: 30 },
+  { id: 'commerce', label: 'Commerce', x: 420, y: 370, size: 30 },
 ];
 
 const CONNECTIONS = [
@@ -22,10 +22,10 @@ const CONNECTIONS = [
   { from: 'orchestrator', to: 'vision', delay: 1 },
   { from: 'orchestrator', to: 'browser', delay: 1.5 },
   { from: 'orchestrator', to: 'memory', delay: 2 },
-  { from: 'orchestrator', to: 'evals', delay: 2.5 },
+  { from: 'orchestrator', to: 'commerce', delay: 2.5 },
   { from: 'voice', to: 'vision', delay: 0.8 },
   { from: 'chat', to: 'browser', delay: 1.2 },
-  { from: 'memory', to: 'evals', delay: 1.8 },
+  { from: 'memory', to: 'commerce', delay: 1.8 },
 ];
 
 const getAgent = (id: string) => AGENTS.find((a) => a.id === id)!;

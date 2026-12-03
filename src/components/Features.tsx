@@ -82,16 +82,16 @@ const Features = () => {
             textTransform: 'uppercase',
             marginBottom: '12px',
           }}>
-            The Platform Layer
+            The Agent Platform
           </span>
           <h2
             className="font-display"
             style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)', fontWeight: 800, color: colors.text, letterSpacing: '-0.03em', lineHeight: 1.15, marginBottom: '16px' }}
           >
-            Everything an Agent Needs to Work
+            Everything an Agent Needs to Act
           </h2>
           <p style={{ color: colors.textSecondary, fontSize: '1rem', maxWidth: '56ch', margin: '0 auto', lineHeight: 1.7 }}>
-            Voice, memory, retrieval, tools and evaluation are wired together on every project — so agents do not just talk, they get things done and stay accountable.
+            Context, memory, tools, protocols and evaluation are wired together on every project — so agents do not just talk, they take the right action and stay accountable for it.
           </p>
         </motion.div>
 

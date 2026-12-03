@@ -65,7 +65,7 @@ const Hero = () => {
                 color: colors.accent,
               }}>
                 <Sparkles size={12} />
-                Voice, Vision &amp; Chat Agents
+                Agentic AI, in Production
                 <span style={{
                   background: colors.accent, color: '#0a0a0f',
                   fontSize: '0.65rem', fontWeight: 700, padding: '1px 6px', borderRadius: '100px',
@@ -85,12 +85,12 @@ const Hero = () => {
                 className="gradient-text"
                 style={{ backgroundImage: `linear-gradient(135deg, ${colors.accent}, ${colors.accentLight})` }}
               >
-                Get Work Done
+                Take Action
               </span>
             </motion.h1>
 
             <motion.p variants={itemVariants} style={{ color: colors.textSecondary, fontSize: '1.05rem', lineHeight: 1.7, maxWidth: '46ch' }}>
-              We design, build and run production AI agents for your business — answering calls in your voice, reading documents and screens, chatting on every channel, and taking action in the systems you already use.
+              We design, build and run production AI agents for your business — answering calls in your voice, reading documents and screens, resolving conversations on every channel, and taking action in the systems you already use. MCP-native, model-agnostic, and measured on outcomes.
             </motion.p>
 
             <motion.div variants={itemVariants} className="flex flex-wrap gap-3">

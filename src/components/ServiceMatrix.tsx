@@ -136,10 +136,10 @@ const ServiceMatrix = () => {
             className="font-display"
             style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)', fontWeight: 800, color: colors.text, letterSpacing: '-0.03em', lineHeight: 1.15, marginBottom: '16px' }}
           >
-            Eight Agent Types, One Partner
+            Nine Agent Types, One Partner
           </h2>
           <p style={{ color: colors.textSecondary, fontSize: '1rem', maxWidth: '56ch', margin: '0 auto', lineHeight: 1.7 }}>
-            Whether you need a voice agent answering your phone line or a fleet of specialists running an entire back office, we build the whole stack — and stay on to keep it performing.
+            From a realtime voice agent on your phone line to a fleet of specialists running an entire back office — and agents that can even complete a purchase — we build the whole stack and stay on to keep it performing.
           </p>
         </motion.div>
 
